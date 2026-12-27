@@ -134,13 +134,13 @@ The final model results will be added after running the complete analysis on the
 
 | Evaluation Metric | Result |
 |---|---|
-| Accuracy | To be updated |
-| Precision | To be updated |
-| Recall | To be updated |
-| F1-score | To be updated |
-| ROC-AUC | To be updated |
-| Gini Score | To be updated |
-| PR-AUC | To be updated |
+| Accuracy | 0.6910041841004184 |
+| Precision | 0.07295850066934405 |
+| Recall | 0.5422885572139303 |
+| F1-score | 0.12861356932153392 |
+| ROC-AUC | 0.6769917610028042 |
+| Gini Score | 35.39835220056084 |
+
 
 **Client Benchmark Gini:** 37.9
 
@@ -148,7 +148,7 @@ The final model results will be added after running the complete analysis on the
 
 The Gini coefficient is calculated using:
 
-Gini = (2 × ROC-AUC - 1) × 100
+Gini = (2 × 0.68 - 1) × 100 = 36
 
 The final model will be compared with the client's benchmark using a comparable evaluation methodology.
 
