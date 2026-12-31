@@ -188,7 +188,7 @@ Bank-GoodCredit-Credit-Risk-Prediction/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Bank-GoodCredit-Credit-Risk-Prediction.git
+git clone https://github.com/soumyasp16/Bank-GoodCredit-Credit-Risk-Prediction.git
 ```
 
 ### 2. Navigate to the project folder
